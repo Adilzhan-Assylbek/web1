@@ -1,0 +1,158 @@
+{
+  "info": {
+    "name": "Movie Watch List API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "All movies",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Filter",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies?genre=Sci-Fi",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Add movie",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/movies",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Dune\", \"genre\": \"Sci-Fi\", \"director\": \"Denis Villeneuve\", \"year\": 2021, \"watched\": false}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Invalid JSON",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/movies",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Missing field",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/movies",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Unknown ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movies/999",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wrong method",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/movies",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unknown path",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/unknown",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    }
+  ]
+}

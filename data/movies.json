@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "director": "Christopher Nolan",
+    "year": 2014,
+    "watched": true
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "watched": true
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "director": "Christopher Nolan",
+    "year": 2008,
+    "watched": true
+  },
+  {
+    "id": 4,
+    "title": "Parasite",
+    "genre": "Thriller",
+    "director": "Bong Joon-ho",
+    "year": 2019,
+    "watched": false
+  },
+  {
+    "id": 5,
+    "title": "The Grand Budapest Hotel",
+    "genre": "Comedy",
+    "director": "Wes Anderson",
+    "year": 2014,
+    "watched": false
+  },
+  {
+    "id": 6,
+    "title": "Whiplash",
+    "genre": "Drama",
+    "director": "Damien Chazelle",
+    "year": 2014,
+    "watched": true
+  },
+  {
+    "id": 7,
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "director": "Denis Villeneuve",
+    "year": 2016,
+    "watched": false
+  },
+  {
+    "id": 8,
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "director": "Hayao Miyazaki",
+    "year": 2001,
+    "watched": false
+  },
+  {
+    "id": 9,
+    "title": "ed",
+    "genre": "edewd",
+    "director": "ewdewd",
+    "year": 2000,
+    "watched": true
+  }
+]

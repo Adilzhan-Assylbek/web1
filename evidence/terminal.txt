@@ -1,0 +1,28 @@
+
+> movie-watch-list@1.0.0 start
+> node server.js
+
+Server running at http://localhost:3000
+[2026-12-18T07:23:23.137Z] GET / 200 6ms
+[2026-12-18T07:23:23.142Z] GET / 200 2ms
+[2026-12-18T07:23:23.144Z] GET /style.css 200 1ms
+[2026-12-18T07:23:23.146Z] GET /app.js 200 0ms
+[2026-12-18T07:23:23.149Z] GET /api/movies 200 1ms
+[2026-12-18T07:23:23.152Z] GET /api/movies?genre=Sci-Fi 200 1ms
+[2026-12-18T07:23:23.154Z] GET /api/movies?genre=none 200 1ms
+[2026-12-18T07:23:23.156Z] GET /api/movies/1 200 1ms
+[2026-12-18T07:23:23.161Z] POST /api/movies 201 4ms
+[2026-12-18T07:23:23.162Z] GET /api/movies/9 200 1ms
+[2026-12-18T07:23:23.163Z] POST /api/movies 400 0ms
+[2026-12-18T07:23:23.164Z] POST /api/movies 400 0ms
+[2026-12-18T07:23:23.166Z] POST /api/movies 400 1ms
+[2026-12-18T07:23:23.168Z] POST /api/movies 400 1ms
+[2026-12-18T07:23:23.170Z] GET /api/movies/999 404 1ms
+[2026-12-18T07:23:23.171Z] DELETE /api/movies 405 0ms
+[2026-12-18T07:23:23.173Z] GET /api/unknown 404 1ms
+[2026-12-18T07:23:23.175Z] GET /unknown 404 0ms
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at readMovies (file:///mnt/data/movie-watch-list/modules/storage.js:7:25)
+[2026-12-18T07:23:23.179Z] GET /api/movies 500 2ms
+[2026-12-18T07:23:23.183Z] GET /api/movies 200 3ms

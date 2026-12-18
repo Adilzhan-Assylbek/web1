@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>
+            Movie Watch List
+        </title>
+        <link href="/style.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <main>
+            <header>
+                <p class="eyebrow">
+                    MY FILM COLLECTION
+                </p>
+                <h1>
+                    Movie Watch List
+                </h1>
+                <p>
+                    Keep track of films you have watched and films you want to see.
+                </p>
+            </header>
+            <section>
+                <h2>
+                    Add a movie
+                </h2>
+                <form id="form">
+                    <div class="fields">
+                        <label>
+                            Title
+                            <input name="title" required=""/>
+                        </label>
+                        <label>
+                            Genre
+                            <input name="genre" required=""/>
+                        </label>
+                        <label>
+                            Director
+                            <input name="director" required=""/>
+                        </label>
+                        <label>
+                            Release year
+                            <input name="year" required="" type="number"/>
+                        </label>
+                    </div>
+                    <div class="actions">
+                        <label>
+                            <input name="watched" type="checkbox"/>
+                            Already watched
+                        </label>
+                        <button>
+                            Add movie
+                        </button>
+                    </div>
+                </form>
+                <p id="message" role="status">
+                </p>
+            </section>
+            <div class="toolbar">
+                <h2>
+                    Your movies
+                    <span id="count">
+                    </span>
+                </h2>
+                <label>
+                    Filter by genre
+                    <input id="filter" placeholder="e.g. Sci-Fi"/>
+                </label>
+            </div>
+            <div class="movies" id="movies">
+            </div>
+        </main>
+        <script defer="" src="/app.js">
+        </script>
+    </body>
+</html>

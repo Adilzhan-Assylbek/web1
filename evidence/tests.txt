@@ -1,0 +1,21 @@
+GET / -> 200
+GET /style.css -> 200
+GET /app.js -> 200
+GET /api/movies -> 200
+GET /api/movies?genre=Sci-Fi -> 200
+GET /api/movies?genre=none -> 200
+GET /api/movies/1 -> 200
+POST /api/movies -> 201
+GET /api/movies/9 -> 200
+POST /api/movies -> 400 {"error":"Invalid JSON"}
+POST /api/movies -> 400 {"error":"title is required and must be a string"}
+POST /api/movies -> 400 {"error":"Invalid release year"}
+POST /api/movies -> 400 {"error":"watched must be boolean"}
+GET /api/movies/999 -> 404 {"error":"Movie not found"}
+DELETE /api/movies -> 405 {"error":"Method Not Allowed"}
+GET /api/unknown -> 404 {"error":"Not Found"}
+GET /unknown -> 404
+GET /api/movies -> 500 {"error":"Internal Server Error"}
+GET /api/movies -> 200
+Missing file recreated with empty array: PASS
+Browser navigation blocked by environment; manual verification required.
